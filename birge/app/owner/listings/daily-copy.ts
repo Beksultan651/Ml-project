@@ -1,0 +1,32 @@
+export const dailyCopy = {
+  kk: {
+    title: 'Күндік өзгеріс', intro: 'Ең үлкен өсім алдыңғы күнмен салыстырылады. Екі толық күннің дерегі есепке алынады.',
+    created: 'Жарияланымдар', edits: 'Өңдеулер', reports: 'Шағымдар', choose: 'Көрсеткішті таңдау',
+    peak: 'Ең үлкен өсім', none: 'Өсім жоқ', insufficient: 'Екі толық күннің дерегі жетпейді',
+    noIncrease: 'Салыстыруға болатын күндерде көрсеткіш өспеді.', equalDays: 'Өсім бірдей болған күндер',
+    day: 'Күн', count: 'Саны', delta: 'Алдыңғы күннен айырмасы', chart: 'Күнді таңдау',
+    today: 'Бүгін, күн аяқталмаған', partial: 'Өңдеу дерегі күннің бір бөлігіне ғана бар',
+    missing: 'Өңдеу әлі тіркелмеген кезең', unavailable: 'Салыстыруға дерек жеткіліксіз',
+    table: 'Күндер бойынша кесте', reportsLink: 'Осы күнгі шағымдарды ашу',
+  },
+  ru: {
+    title: 'Динамика по дням', intro: 'Максимальный прирост считается относительно предыдущего дня. Для сравнения нужны два полных дня наблюдений.',
+    created: 'Публикации', edits: 'Правки', reports: 'Жалобы', choose: 'Выбрать показатель',
+    peak: 'Максимальный прирост', none: 'Роста не было', insufficient: 'Недостаточно данных за два полных дня',
+    noIncrease: 'В дни, для которых доступно сравнение, роста не было.', equalDays: 'Дни с одинаковым приростом',
+    day: 'День', count: 'Количество', delta: 'Изменение за день', chart: 'Выбрать день',
+    today: 'Сегодня, день не завершён', partial: 'Данные о правках за часть дня',
+    missing: 'Учёт правок ещё не вёлся', unavailable: 'Недостаточно данных для сравнения',
+    table: 'Данные по дням', reportsLink: 'Посмотреть жалобы за этот день',
+  },
+  en: {
+    title: 'Daily changes', intro: 'The largest increase is measured against the previous day. Both days must have a full day of recorded activity.',
+    created: 'Publications', edits: 'Edits', reports: 'Reports', choose: 'Choose a metric',
+    peak: 'Largest increase', none: 'No increase', insufficient: 'Two full days of data are needed',
+    noIncrease: 'There was no increase on days with comparable data.', equalDays: 'Days tied for the largest increase',
+    day: 'Date', count: 'Count', delta: 'Change from previous day', chart: 'Choose a day',
+    today: 'Today, still in progress', partial: 'Partial day of edit data',
+    missing: 'Edit tracking had not started', unavailable: 'Insufficient data for comparison',
+    table: 'Daily figures', reportsLink: 'View reports for this day',
+  },
+};

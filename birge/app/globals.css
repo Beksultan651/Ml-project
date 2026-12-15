@@ -1,0 +1,6 @@
+@import "./styles/base.css";
+@import "./styles/board.css";
+@import "./styles/auth.css";
+@import "./styles/profiles-chats.css";
+@import "./styles/admin.css";
+@import "./styles/bug-reports.css";

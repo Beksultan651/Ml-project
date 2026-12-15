@@ -1,0 +1,32 @@
+model,language,text,actual,predicted
+Majority baseline,kk,сатып алушы мені сабақтан соң ұрамын деп қорқытты,threat,abuse
+Majority baseline,kk,жеке хатта күш көрсетемін дейді,threat,abuse
+Majority baseline,kk,"құпия банк кодын сұрап, жасанды төлем парағын жіберген",fraud,abuse
+Majority baseline,kk,алдын ала ақшасын алған соң затты жібермеді,fraud,abuse
+Majority baseline,kk,бірдей жарнаманы чатқа он рет жіберіпті,spam,abuse
+Majority baseline,kk,күн сайын қайта-қайта каналға шақыру түседі,spam,abuse
+Majority baseline,kk,суретке бассам ештеңе ашылмайды,other,abuse
+Majority baseline,kk,жай тексеретін нәрсе бар,other,abuse
+Majority baseline,ru,"пишет, что будет подкарауливать и угрожает ударить",threat,abuse
+Majority baseline,ru,в личку пришли угрозы избить после встречи,threat,abuse
+Majority baseline,ru,"продавец получил предоплату, заблокировал меня и пропал",fraud,abuse
+Majority baseline,ru,отправил фальшивый чек вместо перевода,fraud,abuse
+Majority baseline,ru,весь раздел забит одинаковыми рекламными объявлениями,spam,abuse
+Majority baseline,ru,каждый день присылают дубликаты приглашений,spam,abuse
+Majority baseline,ru,у фотографии не тот цвет,other,abuse
+Majority baseline,ru,заявку послал в неправильный раздел,other,abuse
+Majority baseline,en,someone threatened physical violence against me after pickup,threat,abuse
+Majority baseline,en,the owner told me: “i will hurt you at school”,threat,abuse
+Majority baseline,en,they took a deposit and sent a fake receipt,fraud,abuse
+Majority baseline,en,the courier asked me for a bank code to get my payment,fraud,abuse
+Majority baseline,en,duplicate adverts keep flooding our feed,spam,abuse
+Majority baseline,en,unsolicited channel invites keep arriving every morning,spam,abuse
+Majority baseline,en,my bus was late to the meeting,other,abuse
+Majority baseline,en,nothing happens when i tap on the photo,other,abuse
+Multinomial Naive Bayes,kk,суретке бассам ештеңе ашылмайды,other,abuse
+Multinomial Naive Bayes,kk,жай тексеретін нәрсе бар,other,abuse
+Multinomial Naive Bayes,ru,весь раздел забит одинаковыми рекламными объявлениями,spam,abuse
+Multinomial Naive Bayes,ru,меня обзывают и высмеивают в переписке,abuse,threat
+Logistic Regression,ru,весь раздел забит одинаковыми рекламными объявлениями,spam,other
+Birge production model,ru,меня обзывают и высмеивают в переписке,abuse,other
+Birge production model,ru,участник написал оскорбления в адрес моей семьи,abuse,other

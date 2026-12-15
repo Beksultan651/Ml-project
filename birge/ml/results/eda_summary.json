@@ -1,0 +1,56 @@
+{
+  "rows_raw": 175,
+  "rows_after_required_field_filter": 175,
+  "rows_after_cleaning": 175,
+  "duplicates_removed": 0,
+  "missing_or_blank_values": {
+    "split": 0,
+    "text": 0,
+    "label": 0,
+    "language": 0,
+    "source": 0
+  },
+  "missing_text_or_label_or_split_rows_dropped": 0,
+  "language_missing_values_filled_as_unknown": 0,
+  "class_counts": {
+    "train": {
+      "threat": 29,
+      "fraud": 29,
+      "spam": 29,
+      "abuse": 29,
+      "other": 29
+    },
+    "test": {
+      "threat": 6,
+      "fraud": 6,
+      "spam": 6,
+      "abuse": 6,
+      "other": 6
+    }
+  },
+  "language_counts": {
+    "train": {
+      "en": 35,
+      "kk": 35,
+      "mixed": 40,
+      "ru": 35
+    },
+    "test": {
+      "en": 10,
+      "kk": 10,
+      "ru": 10
+    }
+  },
+  "text_length_characters": {
+    "train": {
+      "min": 23,
+      "median": 41.0,
+      "max": 81
+    },
+    "test": {
+      "min": 24,
+      "median": 43.0,
+      "max": 62
+    }
+  }
+}

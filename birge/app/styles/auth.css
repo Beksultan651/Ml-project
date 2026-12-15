@@ -1,0 +1,36 @@
+main.auth-shell{margin:0;width:100%;max-width:none;min-height:100dvh;padding:38px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:25px;background:radial-gradient(ellipse at top,#c8bafa25,transparent 65%),var(--bg)}
+.auth-brand .brand{font-size:36px}
+.auth-card{width:100%;max-width:490px;padding:32px;border:1px solid var(--line);border-radius:26px;background:var(--surface);box-shadow:0 20px 70px #211d3f0b}
+.auth-intro{margin-bottom:22px}
+.auth-intro h1{font-size:30px;margin:10px 0 12px}
+.auth-intro p{font-size:14px;line-height:1.7;color:var(--muted)}
+.auth-tabs{display:flex;gap:5px;padding:5px;background:var(--soft);border-radius:13px;margin-bottom:24px}
+.auth-tabs button{flex:1;min-height:44px;background:none;border:0;border-radius:9px;font-weight:700;color:var(--muted)}
+.auth-tabs button[aria-pressed=true]{background:var(--surface);color:var(--accent);box-shadow:0 2px 7px #211d3f0a}
+.auth-form{display:grid;gap:17px}
+.auth-form label{display:grid;gap:8px;font-size:14px;font-weight:600}
+.auth-form input{width:100%;min-width:0;min-height:48px;padding:11px 13px;border:1px solid var(--line);border-radius:11px;background:var(--bg);outline:none}
+.auth-form input:focus{border-color:var(--accent);box-shadow:0 0 0 3px #8c7edb20}
+.auth-form input::placeholder{color:var(--muted);font-weight:400}
+.auth-password-field{position:relative;display:flex;align-items:center}
+.auth-password-field input{padding-inline-end:46px}
+.auth-eye{position:absolute;inset-inline-end:6px;width:36px;height:36px;display:grid;place-items:center;border:0;border-radius:8px;background:transparent;color:var(--muted);cursor:pointer}
+.auth-eye:hover{color:var(--ink);background:var(--soft)}
+.auth-success{font-size:13px;color:#15803d;font-weight:600}
+:root.dark .auth-success{color:#86efac}
+.auth-form .button{width:100%;min-height:50px;font-size:15px}
+.auth-channels{padding:0;border:0;min-width:0}
+.auth-channels legend{margin-bottom:8px;font-size:14px;font-weight:600}
+.auth-channels .auth-tabs{margin-bottom:0}
+.auth-channels small{display:block;font-size:11px;font-weight:500}
+.auth-channels button:disabled{opacity:.58}
+.auth-form p{font-size:14px;line-height:1.6}
+.auth-form input[name=code]{letter-spacing:.24em;font-variant-numeric:tabular-nums}
+.auth-card .social-error{font-size:13px;overflow-wrap:anywhere}
+.logout-button{min-height:46px;padding:10px 14px;border:1px solid var(--line);background:var(--surface);gap:8px;font-size:13px}
+.logout-error{max-width:250px;font-size:12px;color:#b73b54}
+:root.dark .logout-error{color:#ffacb5}
+@media(max-width:640px){main.auth-shell{padding:24px 16px;justify-content:flex-start;gap:22px}.auth-card{padding:25px 21px;border-radius:22px}.auth-intro h1{font-size:27px}.auth-form input{font-size:16px}.logout-button{min-width:44px;min-height:44px;padding:10px}.logout-button>span{display:inline}.tools{gap:8px}}
+.profile-signout{max-width:100%}.profile-signout .social-error{max-width:320px;margin-top:10px;font-size:13px}.profile-signout-button{color:var(--accent)}
+@media(max-width:640px){.topbar{flex-wrap:wrap;column-gap:10px;row-gap:10px}.topbar .brand{flex-shrink:0}.topbar .tools{margin-left:auto;flex-wrap:wrap;justify-content:flex-end;max-width:100%}.tools .primary{min-height:40px;height:40px;padding:0 12px;flex-shrink:0}.tools .logout-button{white-space:nowrap;min-height:40px;height:40px;font-size:12px;padding:9px 10px}.profile-signout .button{white-space:normal;text-align:left}}
+@media(max-width:480px){.tools .primary{font-size:0;gap:0;width:40px;padding:9px}}

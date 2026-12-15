@@ -1,0 +1,42 @@
+.daily-trends { gap: 16px; scroll-margin-top: 16px; }
+.daily-trends header p { margin-top: 6px; max-width: 68ch; }
+.daily-picker { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.daily-picker button {
+  display: grid; align-content: start; gap: 4px; text-align: start; padding: 12px;
+  border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); min-width: 0;
+}
+.daily-picker button[aria-pressed="true"] { border-color: var(--accent); background: var(--soft); }
+.daily-picker span { font-size: 14px; font-weight: 600; }
+.daily-picker strong { font-size: clamp(15px, 2vw, 22px); color: var(--accent); font-variant-numeric: tabular-nums; }
+.daily-picker small, .daily-axis { font-size: 12px; color: var(--muted); }
+.daily-chart { display: flex; align-items: stretch; height: 93px; border-bottom: 1px solid var(--line); }
+.daily-chart button {
+  display: flex; align-items: flex-end; justify-content: center; flex: 1; min-width: 0; height: 100%;
+  padding: 5px 1px 0; border: 0; border-radius: 4px 4px 0 0; background: transparent;
+}
+.daily-chart button:hover, .daily-chart button[aria-pressed="true"] { background: var(--soft); }
+.daily-chart button[aria-pressed="true"] { box-shadow: inset 0 -2px 0 var(--accent); }
+.daily-trends button:focus-visible, .daily-trends summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.daily-chart button span { display: block; width: 65%; max-width: 40px; min-height: 2px; border-radius: 4px 4px 0 0; background: var(--accent); opacity: .65; }
+.daily-chart button[aria-pressed="true"] span { opacity: 1; }
+.daily-chart button .daily-untracked { height: 8px; background: repeating-linear-gradient(-45deg, transparent 0 2px, var(--muted) 2px 3px); }
+.daily-axis { display: flex; justify-content: space-between; margin-top: 3px; }
+.daily-inspection { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: 6px 16px; padding-inline-start: 12px; border-inline-start: 3px solid var(--accent); }
+.daily-inspection p { margin-top: 3px; font-variant-numeric: tabular-nums; color: var(--ink); }
+.daily-inspection a, .daily-trends details { font-size: 14px; }
+.daily-trends summary { cursor: pointer; width: fit-content; max-width: 100%; }
+.daily-ties ul { display: flex; flex-wrap: wrap; gap: 5px 8px; list-style: none; margin: 8px 0 0; padding: 0; }
+.daily-ties button { padding: 5px 8px; background: var(--soft); border: none; border-radius: 6px; color: var(--accent); }
+.daily-table { border-top: 1px solid var(--line); padding-top: 12px; }
+.daily-table table { width: 100%; border-collapse: collapse; margin-top: 9px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.daily-table th, .daily-table td { padding: 7px 4px; border-top: 1px solid var(--line); text-align: end; }
+.daily-table th:first-child { text-align: start; }
+.daily-table th { font-weight: 600; }
+.daily-table small { font-weight: 400; }
+@media (max-width: 480px) {
+  .daily-picker { gap: 4px; }
+  .daily-picker button { padding: 7px; overflow-wrap: anywhere; }
+  .daily-picker span { font-size: 12px; }
+  .daily-picker small { font-size: 11px; }
+  .daily-chart { height: 72px; }
+}

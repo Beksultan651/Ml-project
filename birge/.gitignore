@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*
+private/
+deploy/cloudflare/.wrangler/
+.venv/
+__pycache__/
+*.py[cod]

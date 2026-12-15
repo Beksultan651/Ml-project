@@ -1,0 +1,9 @@
+.bug-report-form { display: grid; gap: 14px; }
+.bug-report-form textarea { resize: vertical; }
+.bug-report-result { border-radius: 12px; background: var(--soft); color: var(--accent); padding: 14px 16px; font-weight: 700; }
+.bug-report-panel h1 { font-size: clamp(26px, 4vw, 36px); }
+.topbar.bug-report-guest { margin-left: 0; gap: 12px; padding-inline: var(--pad); }
+.bug-report-guest .brand { display: flex; font-size: clamp(24px, 5vw, 36px); }
+.bug-report-guest .button { min-height: 40px; padding-inline: 12px; }
+.bug-report-guest + #content { margin-left: 0; }
+.auth-bug-report { margin-top: 16px; color: var(--accent); text-decoration: underline; }

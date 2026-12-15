@@ -1,0 +1,6 @@
+.feedback { padding: 12px 18px; }
+.feedback > summary { color: var(--accent); font-weight: 650; cursor: pointer; padding-block: 4px; }
+.form { display: grid; gap: 12px; max-width: 36rem; padding-block: 14px 4px; }
+.form label { display: grid; gap: 6px; font-size: 14px; }
+.form select { width: 100%; min-width: 0; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); font: inherit; }
+.form button { justify-self: start; }
