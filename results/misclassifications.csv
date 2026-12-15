@@ -1,0 +1,31 @@
+model,id,text,actual,predicted
+Baseline,test-001,Ұзын атау жазғанда карточкадағы Өңдеу батырмасы телефон дисплейінің сыртына шығады,ui,database
+Baseline,test-002,Пернетақтамен жүргенде ашылған диалогтың фокусы көрінбейді,ui,database
+Baseline,test-003,Ақ фонда қате туралы сұр жазу оқуға тым көмескі,ui,database
+Baseline,test-004,Мәзірдегі екі белгіше масштаб үлкейгенде бірінің үстіне бірі түседі,ui,database
+Baseline,test-005,iPad-та форма соңындағы Жіберу әрекеті төменгі жолақтың астына кетеді,ui,database
+Baseline,test-006,Қазақша аударма қосылған соң іріктеу өрісінің атауы тар контейнерге сыймай қалды,ui,database
+Baseline,test-007,Жаңартудан кейін Safari терезесінде баннердің жабу белгісін басу мүмкін емес,ui,database
+Baseline,test-008,Клиент дұрыс жауап алады бірақ тізім элементтері бетте бір сызыққа қисық орналасқан,ui,database
+Baseline,test-009,Карточка мәтінін үлкейткенде келесі бөлімнің тақырыбы көрінбей қалды,ui,database
+Baseline,test-010,Кіру жолындағы курсордың қай жерде тұрғаны көрінбейді,ui,database
+Baseline,test-011,Жарамды сұраумен сурет жүктегенде HTTP 503 қайтады,server,database
+Baseline,test-012,Кезектегі құжаттар өңделмейді себебі фондық worker күтпеген жерден жабылады,server,database
+Baseline,test-013,Пайдаланушы рөлі дұрыс болса да растау endpoint 403 жауап береді,server,database
+Baseline,test-014,Ірі есепті алу шақыруы gateway timeout қатесімен аяқталады,server,database
+Baseline,test-015,Мәтін бар сұранысты өңдегенде API сериализация қатесін шығарады,server,database
+Baseline,test-016,Дерекқордан жазба оқу қалыпты бірақ backend JSON өзгерткенде exception пайда болады,server,database
+Baseline,test-017,Webhook дұрыс келді алайда өңдеуші оны қабылдаған соң жауап қайтармайды,server,database
+Baseline,test-018,Сервис жаңарғаннан кейін health маршруты табылмады,server,database
+Baseline,test-019,Карточка мәтіні клиентте дұрыс көрсетіледі бірақ экспорт API 500 қайтарады,server,database
+Baseline,test-020,Жүйеге кіргенде айналдыру индикаторы тоқтамайды және Network ішінде HTTP 504 көрінеді,server,database
+Logistic Regression,test-007,Жаңартудан кейін Safari терезесінде баннердің жабу белгісін басу мүмкін емес,ui,database
+Logistic Regression,test-008,Клиент дұрыс жауап алады бірақ тізім элементтері бетте бір сызыққа қисық орналасқан,ui,server
+Logistic Regression,test-023,Екі оператор бір жолды жаңартқанда дерекқор deadlock қатесін береді,database,server
+Logistic Regression,test-025,Төлемді тіркеу кезінде сыртқы кілтке тиісті жазба табылмады,database,server
+Logistic Regression,test-027,Қайта іске қосылғаннан кейін қайталанған жазбалар табылды және UNIQUE индексі жоқ,database,server
+Multinomial Naive Bayes,test-007,Жаңартудан кейін Safari терезесінде баннердің жабу белгісін басу мүмкін емес,ui,database
+Multinomial Naive Bayes,test-008,Клиент дұрыс жауап алады бірақ тізім элементтері бетте бір сызыққа қисық орналасқан,ui,server
+Multinomial Naive Bayes,test-023,Екі оператор бір жолды жаңартқанда дерекқор deadlock қатесін береді,database,server
+Multinomial Naive Bayes,test-025,Төлемді тіркеу кезінде сыртқы кілтке тиісті жазба табылмады,database,server
+Multinomial Naive Bayes,test-027,Қайта іске қосылғаннан кейін қайталанған жазбалар табылды және UNIQUE индексі жоқ,database,server

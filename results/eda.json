@@ -1,0 +1,47 @@
+{
+  "raw_rows": 120,
+  "clean_rows": 120,
+  "missing_by_column": {
+    "id": 0,
+    "split": 0,
+    "text": 0,
+    "label": 0
+  },
+  "incomplete_rows_dropped": 0,
+  "duplicates_removed": 0,
+  "exact_train_test_overlap": 0,
+  "class_counts": {
+    "train": {
+      "ui": 30,
+      "server": 30,
+      "database": 30
+    },
+    "test": {
+      "ui": 10,
+      "server": 10,
+      "database": 10
+    }
+  },
+  "text_length_characters": {
+    "train": {
+      "count": 90.0,
+      "mean": 60.81111111111111,
+      "std": 7.229612084088053,
+      "min": 46.0,
+      "25%": 56.0,
+      "50%": 60.5,
+      "75%": 65.75,
+      "max": 80.0
+    },
+    "test": {
+      "count": 30.0,
+      "mean": 70.16666666666667,
+      "std": 12.11178774165278,
+      "min": 47.0,
+      "25%": 63.25,
+      "50%": 69.0,
+      "75%": 80.75,
+      "max": 91.0
+    }
+  }
+}

@@ -1,0 +1,4 @@
+model,cv_macro_f1,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1
+Baseline,0.166667,0.333333,0.111111,0.333333,0.166667
+Logistic Regression,0.865443,0.833333,0.863095,0.833333,0.833333
+Multinomial Naive Bayes,0.797182,0.833333,0.863095,0.833333,0.833333

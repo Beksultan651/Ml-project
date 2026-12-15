@@ -1,0 +1,60 @@
+{
+  "selected_model": "Logistic Regression",
+  "train_size": 90,
+  "test_size": 30,
+  "labels": [
+    "ui",
+    "server",
+    "database"
+  ],
+  "confusion_matrix": [
+    [
+      8,
+      1,
+      1
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      3,
+      7
+    ]
+  ],
+  "classification_report": {
+    "ui": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 10.0
+    },
+    "server": {
+      "precision": 0.7142857142857143,
+      "recall": 1.0,
+      "f1-score": 0.8333333333333334,
+      "support": 10.0
+    },
+    "database": {
+      "precision": 0.875,
+      "recall": 0.7,
+      "f1-score": 0.7777777777777778,
+      "support": 10.0
+    },
+    "accuracy": 0.8333333333333334,
+    "macro avg": {
+      "precision": 0.8630952380952381,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 30.0
+    },
+    "weighted avg": {
+      "precision": 0.863095238095238,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 30.0
+    }
+  }
+}
